@@ -1,4 +1,3 @@
-import React from 'react';
 import { Phone, Mail } from 'lucide-react';
 import Header from './components/Header';
 import Hero from './components/Hero';

@@ -1,4 +1,3 @@
-import React from 'react';
 import { Phone, Mail, MapPin, ShieldCheck, Instagram, Facebook, Send } from 'lucide-react';
 
 const Footer = () => {

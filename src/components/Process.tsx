@@ -1,4 +1,3 @@
-import React from 'react';
 import { ClipboardList, FileUp, Search, FileCheck } from 'lucide-react';
 
 const steps = [

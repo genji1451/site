@@ -1,5 +1,4 @@
-import React from 'react';
-import { ShieldCheck, Target, BadgeCheck, Clock4, Users } from 'lucide-react';
+import { ShieldCheck, BadgeCheck, Clock4, Users } from 'lucide-react';
 
 const WhyUs = () => {
   const features = [

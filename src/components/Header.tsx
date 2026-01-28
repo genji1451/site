@@ -1,4 +1,3 @@
-import React from 'react';
 import { Phone, Mail, Clock, ShieldCheck } from 'lucide-react';
 
 const Header = () => {
