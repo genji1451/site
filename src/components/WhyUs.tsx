@@ -33,20 +33,20 @@ const WhyUs = () => {
             <p className="text-slate-300 mb-8 leading-relaxed">
               Мы гарантируем полную независимость, юридическую значимость отчетов и профессиональный подход к каждой детали.
             </p>
-            <button className="bg-secondary hover:bg-secondary-dark text-white px-8 py-3 rounded font-bold transition-all">
+            <button className="bg-white text-primary hover:bg-slate-100 px-8 py-3 rounded-md font-bold transition-all">
               Узнать больше о компании
             </button>
           </div>
           
           <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-8 lg:pl-16">
             {features.map((feature, index) => (
-              <div key={index} className="flex space-x-4">
-                <div className="flex-shrink-0 text-secondary mt-1">
+              <div key={index} className="flex space-x-4 p-5 rounded-2xl border border-slate-700/60 bg-primary-light/50">
+                <div className="flex-shrink-0 text-secondary-light mt-1">
                   {feature.icon}
                 </div>
                 <div>
                   <h3 className="text-xl font-bold mb-2">{feature.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed">
+                  <p className="text-slate-300 text-sm leading-relaxed">
                     {feature.description}
                   </p>
                 </div>

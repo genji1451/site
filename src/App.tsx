@@ -7,7 +7,7 @@ import Process from './components/Process';
 import Footer from './components/Footer';
 
 const ReviewCard = ({ name, role, text }: { name: string, role: string, text: string }) => (
-  <div className="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-lg transition-shadow">
+  <div className="p-8 bg-white rounded-2xl border border-slate-200 hover:shadow-xl transition-shadow">
     <div className="flex text-secondary mb-4">
       {[...Array(5)].map((_, i) => (
         <svg key={i} className="w-5 h-5 fill-current" viewBox="0 0 20 20">
@@ -15,17 +15,17 @@ const ReviewCard = ({ name, role, text }: { name: string, role: string, text: st
         </svg>
       ))}
     </div>
-    <p className="text-gray-600 mb-6 italic">"{text}"</p>
+    <p className="text-slate-600 mb-6 italic">"{text}"</p>
     <div>
       <h4 className="font-bold text-primary">{name}</h4>
-      <span className="text-sm text-gray-500">{role}</span>
+      <span className="text-sm text-slate-500">{role}</span>
     </div>
   </div>
 );
 
 function App() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen">
       <Header />
       <main>
         <Hero />
@@ -34,7 +34,7 @@ function App() {
         <Process />
         
         {/* Reviews Section */}
-        <section className="py-20 bg-white">
+        <section className="py-20">
           <div className="container mx-auto px-4 md:px-8">
             <h2 className="text-3xl font-bold text-center text-primary mb-16">Отзывы клиентов</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -58,9 +58,9 @@ function App() {
         </section>
 
         {/* Contact Form Section */}
-        <section id="contacts" className="py-20 bg-slate-50">
+        <section id="contacts" className="py-20">
           <div className="container mx-auto px-4 md:px-8">
-            <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+            <div className="max-w-5xl mx-auto bg-white/90 rounded-3xl border border-slate-200 shadow-xl overflow-hidden flex flex-col md:flex-row">
               <div className="md:w-1/2 p-8 md:p-12 bg-primary text-white">
                 <h2 className="text-3xl font-bold mb-6">Свяжитесь с нами</h2>
                 <p className="text-slate-300 mb-8 leading-relaxed">
@@ -68,14 +68,14 @@ function App() {
                 </p>
                 <div className="space-y-6">
                   <div className="flex items-center">
-                    <div className="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center mr-4">
-                      <Phone size={18} className="text-secondary" />
+                    <div className="w-10 h-10 bg-primary-light rounded-full flex items-center justify-center mr-4">
+                      <Phone size={18} className="text-secondary-light" />
                     </div>
                     <span>+7 (915) 106-73-54</span>
                   </div>
                   <div className="flex items-center">
-                    <div className="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center mr-4">
-                      <Mail size={18} className="text-secondary" />
+                    <div className="w-10 h-10 bg-primary-light rounded-full flex items-center justify-center mr-4">
+                      <Mail size={18} className="text-secondary-light" />
                     </div>
                     <span>info@epos-expert.ru</span>
                   </div>
@@ -85,16 +85,16 @@ function App() {
               <div className="md:w-1/2 p-8 md:p-12">
                 <form className="space-y-4">
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">Ваше имя</label>
-                    <input type="text" className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Иван Иванов" />
+                    <label className="block text-sm font-medium text-slate-700 mb-1">Ваше имя</label>
+                    <input type="text" className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-all" placeholder="Иван Иванов" />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">Телефон</label>
-                    <input type="tel" className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="+7 (___) ___-__-__" />
+                    <label className="block text-sm font-medium text-slate-700 mb-1">Телефон</label>
+                    <input type="tel" className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-all" placeholder="+7 (___) ___-__-__" />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-1">Тип экспертизы</label>
-                    <select className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all">
+                    <label className="block text-sm font-medium text-slate-700 mb-1">Тип экспертизы</label>
+                    <select className="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-all">
                       <option>Выберите услугу</option>
                       <option>Строительная экспертиза</option>
                       <option>Автотехническая экспертиза</option>
@@ -102,7 +102,7 @@ function App() {
                       <option>Другое</option>
                     </select>
                   </div>
-                  <button className="w-full bg-secondary hover:bg-secondary-dark text-white font-bold py-4 rounded-lg shadow-lg transition-all mt-4">
+                  <button className="w-full bg-primary hover:bg-primary-light text-white font-bold py-4 rounded-lg shadow-lg transition-all mt-4">
                     Отправить заявку
                   </button>
                   <p className="text-[10px] text-gray-400 text-center mt-4">

@@ -1,24 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #003366;
-  --color-primary-dark: #002244;
-  --color-primary-light: #004488;
+  --color-primary: #141f69;
+  --color-primary-dark: #0d1547;
+  --color-primary-light: #1d2a85;
   
-  --color-secondary: #c5a059;
-  --color-secondary-dark: #a68541;
-  --color-secondary-light: #d4b77e;
+  --color-secondary: #2b3aa3;
+  --color-secondary-dark: #1b2678;
+  --color-secondary-light: #dbe2ff;
   
-  --color-accent: #e31937;
+  --color-accent: #ffffff;
 }
 
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
+  color-scheme: light;
+  color: #141f69;
   background-color: #f8fafc;
 
   font-synthesis: none;
@@ -27,10 +26,33 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes heroLogoFloat {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: translateY(-10px) scale(1.03);
+    opacity: 0.16;
+  }
+}
+
+.hero-logo-dynamic {
+  animation: heroLogoFloat 7s ease-in-out infinite;
+}
+
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  color: #1a202c;
-  background-color: #ffffff;
+  color: #141f69;
+  background:
+    radial-gradient(circle at top right, rgba(20, 31, 105, 0.15), transparent 35%),
+    radial-gradient(circle at top left, rgba(13, 21, 71, 0.1), transparent 30%),
+    #f8fafc;
 }
